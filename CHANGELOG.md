@@ -1,5 +1,16 @@
 # Changelog
 
+## v2.0.0
+
+### Added or Changed
+- Modernized `BLANK_README.md` with a centered header, inline summary and versioned tech shield rows, compact link bar, full-width hero visual slot, gallery and feature-row options, and concise Quick Start, What it does, Develop, and Roadmap sections
+- Rewrote `README.md` to use the new layout and match the repository's public metadata, Unlicense, and available assets
+- Added `skills/readme/SKILL.md` with repo discovery, shield, visual, variant, hygiene, and verification guidance for creating, updating, and reviewing READMEs
+
+### Removed
+- Legacy template boilerplate: table of contents, top links, duplicate Built With section, contributor widget, contact block, generic acknowledgments, and unused link definitions
+
+
 ## v1.1.2
 
 ### Added or Changed
