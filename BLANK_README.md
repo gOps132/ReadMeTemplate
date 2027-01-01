@@ -74,22 +74,32 @@ pnpm dev
 </p>
 <p align="center"><sub>Left: dashboard overview. Right: editor detail.</sub></p>
 
-<!-- Option B: 2-column feature rows with WebP clips and poster fallback (comment out Option A to use).
+<!-- Option B: 2-column feature rows with copy on the left and WebP media with poster fallback on the right (comment out Option A to use).
 <table>
   <tr>
+    <td width="50%" valign="middle">
+      <h3>Feature one</h3>
+      <p>Short sentence on what the feature does and why it matters.</p>
+      <p><a href="docs/">Docs &rarr;</a></p>
+    </td>
     <td width="50%">
       <picture>
         <source srcset="docs/assets/feature-1.webp" type="image/webp">
         <img src="docs/assets/feature-1.poster.jpg" alt="Feature one" width="100%">
       </picture>
-      <p align="center"><sub>Feature one in action</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <h3>Feature two</h3>
+      <p>Short sentence on the second highlight and the outcome it unlocks.</p>
+      <p><a href="docs/">Docs &rarr;</a></p>
     </td>
     <td width="50%">
       <picture>
         <source srcset="docs/assets/feature-2.webp" type="image/webp">
         <img src="docs/assets/feature-2.poster.jpg" alt="Feature two" width="100%">
       </picture>
-      <p align="center"><sub>Feature two in action</sub></p>
     </td>
   </tr>
 </table>
